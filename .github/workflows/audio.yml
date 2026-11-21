@@ -1,14 +1,7 @@
 name: Audio del giorno
 
 on:
-  schedule:
-    # il post esce verso le 00:10: primo tentativo alle 00:30 (ora italiana d'inverno), poi riprove
-    # se GitHub ritarda o il post non c'è ancora; se l'audio del giorno c'è già, non fanno nulla
-    - cron: "30 23 * * *"
-    - cron: "30 0 * * *"
-    - cron: "13 2 * * *"
-    - cron: "41 3 * * *"
-    - cron: "47 4 * * *"   # ultimo tentativo: se il post non c'è ancora, arriva la mail
+  # pianificazione sospesa: si avvia solo a mano
   workflow_dispatch:
     inputs:
       data:

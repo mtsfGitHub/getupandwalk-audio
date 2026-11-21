@@ -1,10 +1,9 @@
 name: Novità voci Azure
 
-# Ogni lunedì controlla se Azure ha nuove voci italiane: se sì, apre un avviso (arriva per mail)
+# Controlla se Azure ha nuove voci italiane: se sì, apre un avviso (arriva per mail)
 # e rifà i campioni da ascoltare sul sito.
 on:
-  schedule:
-    - cron: "17 9 * * 1"
+  # pianificazione sospesa (era ogni lunedì alle 9:17 UTC): si avvia solo a mano
   workflow_dispatch:
 
 permissions:
